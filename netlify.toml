@@ -23,6 +23,28 @@
 # Unknown URLs get build/404.html with a real 404 status.
 # ---------------------------------------------------------------------------
 
+# Old WordPress project addresses whose slug differs from the saved previous slugs,
+# and old WordPress feed URLs. These must come before the /portfolio/* rule below.
+[[redirects]]
+  from = "/portfolio/shumaila_s-london-gulberg-lahore"
+  to = "/portfolio/beauty-salon-interior-design-gulberg-lahore"
+  status = 301
+
+[[redirects]]
+  from = "/portfolio/barka-mall-barka-oman"
+  to = "/portfolio/shopping-mall-architecture-design-oman"
+  status = 301
+
+[[redirects]]
+  from = "/portfolio/barka-mall-barka-oman/feed"
+  to = "/portfolio/shopping-mall-architecture-design-oman"
+  status = 301
+
+[[redirects]]
+  from = "/portfolio/:slug/feed"
+  to = "/portfolio/:slug"
+  status = 301
+
 # Project pages: those with their own description are pre-rendered; the rest
 # (not indexed yet) are served by the app shell, which renders them in the browser.
 [[redirects]]
@@ -69,6 +91,187 @@
 [[redirects]]
   from = "/category/construction/*"
   to = "/construction"
+  status = 301
+
+# Old WordPress service pages, tags, portfolio categories and date archives (Google still crawls them).
+[[redirects]]
+  from = "/our-services/architecture/*"
+  to = "/architecture"
+  status = 301
+
+[[redirects]]
+  from = "/our-services/interior-design/*"
+  to = "/interior-design"
+  status = 301
+
+[[redirects]]
+  from = "/our-services/construction/*"
+  to = "/construction"
+  status = 301
+
+[[redirects]]
+  from = "/our-services/*"
+  to = "/services"
+  status = 301
+
+[[redirects]]
+  from = "/tag/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/tag/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/category/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/portfolio-category/architecture/*"
+  to = "/architecture"
+  status = 301
+
+[[redirects]]
+  from = "/portfolio-category/interior-design/*"
+  to = "/interior-design"
+  status = 301
+
+[[redirects]]
+  from = "/portfolio-category/*"
+  to = "/portfolio"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/portfolio-category/architecture/*"
+  to = "/architecture"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/portfolio-category/interior-design/*"
+  to = "/interior-design"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/portfolio-category/*"
+  to = "/portfolio"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/portfolio/*"
+  to = "/portfolio"
+  status = 301
+
+[[redirects]]
+  from = "/2017/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/2017/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/2018/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/2018/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/2019/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/2019/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/2020/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/2020/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/2021/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/2021/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/2022/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/2022/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/2023/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/2023/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/2024/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/2024/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/2025/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/2025/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/2026/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/2026/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/seeca"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/seeca/*"
+  to = "/"
   status = 301
 
 [[redirects]]
